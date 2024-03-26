@@ -7,7 +7,7 @@ In this document, it is described how you are getting the needed information for
 
 https://docs.paloaltonetworks.com/common-services/identity-and-access-access-management/manage-identity-and-access/add-service-accounts
 
-
+- Assign Roles => "All Apps&Services" - "Superuser"
 ***
 
 
