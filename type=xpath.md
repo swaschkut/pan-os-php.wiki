@@ -19,7 +19,7 @@ possible filters:
 
 * **'filter-nameattribute=Palo Alto Networks Sinkhole'**
 
-* **'filter-test=panw-auth-portal-exclude-list'**
+* **'filter-text=panw-auth-portal-exclude-list'**
 
 additional output flags, to not only display xpath:
 * **display-xmlnode** - print XML content found on xPath
