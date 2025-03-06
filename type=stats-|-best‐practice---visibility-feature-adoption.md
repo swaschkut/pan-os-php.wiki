@@ -22,7 +22,7 @@ Panorama configuration:
 
 
 for a better summary, please use the following pan-os-php command with the filter:
-pan-os-php type=rule ruletype=security location=any in=config.php 
+pan-os-php type=rule 
 
 - these numbers itself can be checked with the following single pan-os-php commands:
 
@@ -31,117 +31,117 @@ pan-os-php type=rule ruletype=security location=any in=config.php
 
 //Security Rules
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(action is.allow)'
+pan-os-php type=rule 'filter=(action is.allow)' ruletype=security location=any in=config.php
 ```
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(action is.allow) and (rule is.enabled)'
+pan-os-php type=rule 'filter=(action is.allow) and (rule is.enabled)' ruletype=security location=any in=config.php
 ```
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(action is.allow) and (rule is.disabled)'
+pan-os-php type=rule 'filter=(action is.allow) and (rule is.disabled)' ruletype=security location=any in=config.php
 ```
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled)'
+pan-os-php type=rule 'filter=(rule is.enabled)' ruletype=security location=any in=config.php
 ```
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=!(action is.allow)'
+pan-os-php type=rule 'filter=!(action is.allow)' ruletype=security location=any in=config.php
 ```
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=!(action is.allow) and (rule is.enabled)'
+pan-os-php type=rule 'filter=!(action is.allow) and (rule is.enabled)' ruletype=security location=any in=config.php
 ```
 
 
 //Logging
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and (log at.end)'
+pan-os-php type=rule 'filter=(rule is.enabled) and (log at.end)' ruletype=security location=any in=config.php
 ```
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and (log at.end) and !(log at.start)'
+pan-os-php type=rule 'filter=(rule is.enabled) and (log at.end) and !(log at.start)' ruletype=security location=any in=config.php
 ```
 //Log Forwarding Profiles
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and (logprof is.set)'
+pan-os-php type=rule 'filter=(rule is.enabled) and (logprof is.set)' ruletype=security location=any in=config.php
 ```
 //Wildfire Analysis Profiles
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(wf is.visibility)'
+pan-os-php type=rule 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(wf is.visibility)' ruletype=security location=any in=config.php
 ```
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(wf is.best-practice)'
+pan-os-php type=rule 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(wf is.best-practice)' ruletype=security location=any in=config.php
 ```
 
 //Zone Protection
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and !(from is.any) and (from all.has.from.query subquery1)' 'subquery1=(zpp is.set)'
+pan-os-php type=rule 'filter=(rule is.enabled) and !(from is.any) and (from all.has.from.query subquery1)' 'subquery1=(zpp is.set)' ruletype=security location=any in=config.php
 ```
 
 // App-ID
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and !(app is.any)'
+pan-os-php type=rule 'filter=(rule is.enabled) and !(app is.any)' ruletype=security location=any in=config.php
 ```
 
 //User-ID
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and !(user is.any)'
+pan-os-php type=rule 'filter=(rule is.enabled) and !(user is.any)' ruletype=security location=any in=config.php
 ```
 
 //Service/Port
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and !(service is.any)'
+pan-os-php type=rule 'filter=(rule is.enabled) and !(service is.any)' ruletype=security location=any in=config.php
 ```
 
 //Antivirus Profiles
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(av is.visibility)'
+pan-os-php type=rule 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(av is.visibility)' ruletype=security location=any in=config.php
 ```
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(av is.best-practice)'
+pan-os-php type=rule 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(av is.best-practice)' ruletype=security location=any in=config.php
 ```
 //Anti-Spyware Profiles
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(as is.visibility)'
+pan-os-php type=rule 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(as is.visibility)' ruletype=security location=any in=config.php
 ```
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(as is.best-practice)'
+pan-os-php type=rule 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(as is.best-practice)' ruletype=security location=any in=config.php
 ```
 //Vulnerability Profiles
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(vp is.visibility)'
+pan-os-php type=rule 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(vp is.visibility)' ruletype=security location=any in=config.php
 ```
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(vp is.best-practice)'
+pan-os-php type=rule 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(vp is.best-practice)' ruletype=security location=any in=config.php
 ```
 //File Blocking Profiles
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(fb is.visibility)'
+pan-os-php type=rule 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(fb is.visibility)' ruletype=security location=any in=config.php
 ```
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(fb is.best-practice)'
+pan-os-php type=rule 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(fb is.best-practice)' ruletype=security location=any in=config.php
 ```
 
 //Data Filtering
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and (secprof data-profile.is.set)'
+pan-os-php type=rule 'filter=(rule is.enabled) and (secprof data-profile.is.set)' ruletype=security location=any in=config.php
 ```
 
 //URL Filtering Profiles
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(url.site-access is.visibility)'
+pan-os-php type=rule 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(url.site-access is.visibility)' ruletype=security location=any in=config.php
 ```
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(url.site-access is.best-practice)'
+pan-os-php type=rule 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(url.site-access is.best-practice)' ruletype=security location=any in=config.php
 ```
 //Credential Theft Prevention
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(url.user-credential-detection is.visibility)'
+pan-os-php type=rule 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(url.user-credential-detection is.visibility)' ruletype=security location=any in=config.php
 ```
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(url.user-credential-detection is.best-practice)'
+pan-os-php type=rule 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(url.user-credential-detection is.best-practice)' ruletype=security location=any in=config.php
 ```
 
 //DNS Security
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(dns-security is.visibility)'
+pan-os-php type=rule 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(dns-security is.visibility)' ruletype=security location=any in=config.php
 ```
 ```bash
-pan-os-php type=rule ruletype=security location=any in=config.php 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(dns-security is.best-practice)'
+pan-os-php type=rule 'filter=(rule is.enabled) and (secprof has.from.query subquery1)' 'subquery1=(dns-security is.best-practice)' ruletype=security location=any in=config.php
 ```
