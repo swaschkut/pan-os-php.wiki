@@ -21,12 +21,8 @@ Panorama configuration:
 - number are per DeviceGroup and then combined for a overall coverage. A Panorama does have SecurityRules at Shared Level so also these must be checked.
 
 
-for a better summary, please use the following pan-os-php command with the filter:
-pan-os-php type=rule 
 
 - these numbers itself can be checked with the following single pan-os-php commands:
-
-
 
 
 //Security Rules
