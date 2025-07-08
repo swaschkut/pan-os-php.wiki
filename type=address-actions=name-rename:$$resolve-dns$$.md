@@ -8,8 +8,11 @@ docker run  --name panosphp --rm -v ${PWD}:/share -it swaschkut/pan-os-php:lates
 apt-get install host
 
 vi /etc/resolve.conf
+
 nameserver a.b.c.d
 
+
+***
 
 
 `pan-os-php type=address in=api://PANORAMA-MGMT-IP actions=name-rename:$$resolve-dns$$ location=any`
