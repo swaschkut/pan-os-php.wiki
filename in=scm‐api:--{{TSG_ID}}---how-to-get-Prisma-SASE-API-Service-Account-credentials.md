@@ -18,4 +18,4 @@ some Palo Alto Networks documentation about Strata Cloud Manager:
 https://docs.paloaltonetworks.com/content/dam/techdocs/en_US/pdf/cloud-management/cloud-management-for-ngfws.pdf
 
 **Strata Cloud Manager platform guide:**
-https://docs.paloaltonetworks.com/content/dam/techdocs/en_US/pdf/cloud-management/cloud-management-guide.pdf (edited) 
+https://docs.paloaltonetworks.com/content/dam/techdocs/en_US/pdf/cloud-management/cloud-management-guide.pdf
