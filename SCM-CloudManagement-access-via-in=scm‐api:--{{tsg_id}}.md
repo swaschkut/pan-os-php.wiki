@@ -24,7 +24,7 @@ possible ways to add this Service Account to PAN-OS-PHP:
 
 
 or use any of the available UTIL:
-- pan-os-php type=address in=sase-api://{{tsg_id}}
+- pan-os-php type=address in=scm-api://{{tsg_id}}
 
 `there is a client_id / client_secret prompt implemented`
 ***
