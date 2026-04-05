@@ -32,19 +32,19 @@ or use any of the available UTIL:
 Right now the following PAN-OS-PHP util types are implemented:
 
 useable with all actions / filter: [use listactions / listfilters to get more information about the existing once]
-- pan-os-php type=address in=sase-api://{{tsg_id}} location=any
-- pan-os-php type=service in=sase-api://{{tsg_id}} location=any
-- pan-os-php type=tag in=sase-api://{{tsg_id}} location=any
+- pan-os-php type=address in=scm-api://{{tsg_id}} location=any
+- pan-os-php type=service in=scm-api://{{tsg_id}} location=any
+- pan-os-php type=tag in=scm-api://{{tsg_id}} location=any
 
 only available with 'actions=display'
-- pan-os-php type=rule ruletype=security in=sase-api://{{tsg_id}} location=any
-- pan-os-php type=schedule in=sase-api://{{tsg_id}} location=any
+- pan-os-php type=rule ruletype=security in=scm-api://{{tsg_id}} location=any
+- pan-os-php type=schedule in=scm-api://{{tsg_id}} location=any
 
 
 ***
 
 partial config extraction
-- pan-os-php type=upload in=sase-api://{{tsg_id}} out=cloudmangement.xml
+- pan-os-php type=upload in=scm-api://{{tsg_id}} out=cloudmangement.xml
 
 
 
@@ -55,6 +55,6 @@ partial config extraction
 
 **PRE-ALPHA**
 
-- pan-os-php type=address-merger in=sase-api://{{tsg_id}} location=any allowmergingwithupperlevel exportcsv=adr-merger.html projectfolder=/share
-- pan-os-php type=service-merger in=sase-api://{{tsg_id}} location=any allowmergingwithupperlevel exportcsv=srv-merger.html projectfolder=/share
-- pan-os-php type=tag-merger in=sase-api://{{tsg_id}} location=any allowmergingwithupperlevel exportcsv=tag-merger.html projectfolder=/share
+- pan-os-php type=address-merger in=scm-api://{{tsg_id}} location=any allowmergingwithupperlevel exportcsv=adr-merger.html projectfolder=/share
+- pan-os-php type=service-merger in=scm-api://{{tsg_id}} location=any allowmergingwithupperlevel exportcsv=srv-merger.html projectfolder=/share
+- pan-os-php type=tag-merger in=scm-api://{{tsg_id}} location=any allowmergingwithupperlevel exportcsv=tag-merger.html projectfolder=/share
